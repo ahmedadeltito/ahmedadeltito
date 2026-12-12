@@ -1,6 +1,6 @@
 # 🔭 A little bit about myself: ...
 
-I’m Ahmed, known to many as Tito. With over 12 years of expertise in mobile development, particularly Android, I’ve honed my skills as a Senior Software Engineer.
+I’m Ahmed, known to many as Tito. With over 15 years of expertise in mobile development, particularly Android, I’ve honed my skills as a Senior Software Engineer.
 
 <span style="white-space: pre-wrap; margin: 14px 0px;">Throughout my career, I’ve had the privilege of contributing to renowned companies such as <a class="silk-link" href="https://www.workday.com/">Workday,</a> <a class="silk-link" href="https://www.zendesk.com/">Zendesk,</a> <a class="silk-link" href="https://www.swvl.com/">Swvl,</a> <a class="silk-link" href="https://www.bevy.com/">Bevy,</a> <a class="silk-link" href="https://www.letsmake.com/">Letsmake,</a> and <a class="silk-link" href="https://github.com/varabyte/kobweb/">StarWalletLabs</a>.</span>
 
